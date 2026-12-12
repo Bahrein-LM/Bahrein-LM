@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="274" height="44" viewBox="0 0 274 44" role="img" aria-label="LINKEDIN connect">
+  <defs>
+    <linearGradient id="cta-li-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#110508"/>
+      <stop offset="100%" stop-color="#280910"/>
+    </linearGradient>
+    <linearGradient id="cta-li-glint" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF2A4B" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FF2A4B" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#FF2A4B" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="cta-li-clip"><rect x="1" y="1" width="272" height="42" rx="10"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="272" height="42" rx="10" fill="url(#cta-li-bg)" stroke="#991B1B" stroke-width="1.3"/>
+  <g clip-path="url(#cta-li-clip)">
+    <rect x="-80" y="1" width="80" height="2" fill="url(#cta-li-glint)">
+      <animate attributeName="x" from="-80" to="354" dur="3.6s" begin="0.9s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <!-- Icon -->
+  <g transform="translate(16, 13) scale(0.75)">
+    <path d="M4.98 3.5a2.48 2.48 0 11-.02 4.96 2.48 2.48 0 01.02-4.96zM3 9h4v12H3V9zm7 0h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C21.65 8.65 22 11.3 22 14.75V21h-4v-5.55c0-1.32-.03-3.02-1.84-3.02-1.84 0-2.12 1.44-2.12 2.92V21h-4V9z" fill="#FF4D6A"/>
+  </g>
+  <!-- Coding Text -->
+  <text x="44" y="26" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8" fill="#F8E9EC">
+    LINKEDIN <tspan fill="#EF4444">//</tspan> <tspan fill="#E5C5CC" font-weight="500">connect</tspan>
+  </text>
+  <!-- Live LED -->
+  <circle cx="258" cy="22" r="2.8" fill="#FF2A4B">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" begin="0.9s" repeatCount="indefinite"/>
+  </circle>
+</svg>

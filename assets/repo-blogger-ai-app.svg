@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="216" height="198" viewBox="0 0 216 198" role="img" aria-label="blogger-ai-app repository card">
+
+  <defs>
+    <linearGradient id="rc1-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070507"/>
+      <stop offset="52%" stop-color="#0C0609"/>
+      <stop offset="100%" stop-color="#14070B"/>
+    </linearGradient>
+    <radialGradient id="rc1-glow-tr" cx="85%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#991B1B" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#7F1D1D" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#050507" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rc1-glow-bl" cx="15%" cy="90%" r="50%">
+      <stop offset="0%" stop-color="#7F1D1D" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#050507" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rc1-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#521521"/>
+      <stop offset="50%" stop-color="#290D14"/>
+      <stop offset="100%" stop-color="#7F1D1D"/>
+    </linearGradient>
+    <linearGradient id="rc1-scan" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#EF4444" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#EF4444" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#EF4444" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rc1-beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#DC2626" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FF2A4B" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#DC2626" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="rc1-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1E0A0F" stroke-width="0.8"/>
+    </pattern>
+    <clipPath id="rc1-clip">
+      <rect x="1" y="1" width="214" height="196" rx="14"/>
+    </clipPath>
+    <filter id="rc1-softglow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="rc1-strongglow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#rc1-clip)">
+    <rect x="0" y="0" width="216" height="198" fill="url(#rc1-bg)"/>
+    <rect x="0" y="0" width="216" height="198" fill="url(#rc1-grid)" opacity="0.72"/>
+    <rect x="0" y="0" width="216" height="198" fill="url(#rc1-glow-tr)"/>
+    <rect x="0" y="0" width="216" height="198" fill="url(#rc1-glow-bl)"/>
+    <rect x="-180" y="1" width="180" height="2" fill="url(#rc1-beam)" opacity="0.85">
+      <animate attributeName="x" from="-180" to="396" dur="5.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="1" y="1" width="214" height="196" rx="14" fill="none" stroke="url(#rc1-border)" stroke-width="1.4"/>
+  <g stroke="#7F1D1D" stroke-width="1.3" fill="none" opacity="0.7">
+    <path d="M 10 24 L 10 10 L 24 10"/>
+    <path d="M 192 10 L 206 10 L 206 24"/>
+    <path d="M 10 174 L 10 188 L 24 188"/>
+    <path d="M 192 188 L 206 188 L 206 174"/>
+  </g>
+
+  <!-- Top animated laser edge -->
+  <rect x="14" y="1" width="60" height="2.2" rx="1" fill="#EF4444">
+    <animate attributeName="x" values="14;142;14" dur="4.2s" begin="0.55s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Repo tag & title -->
+  <text x="18" y="26" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" letter-spacing="1.4" fill="#EF4444">REPO // 02</text>
+  <text x="198" y="26" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#5E434A">&#8599;</text>
+  <text x="18" y="48" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" font-weight="700" fill="#F6ECEE">blogger-ai-app</text>
+
+  <!-- Description -->
+  <text x="18" y="74" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#C9AEB4">A selected project from</text>
+  <text x="18" y="92" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#C9AEB4">this public body of</text>
+  <text x="18" y="110" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#C9AEB4">work.</text>
+
+  <!-- Bottom metadata footer -->
+  <line x1="18" y1="158" x2="198" y2="158" stroke="#310E16" stroke-width="1"/>
+  <circle cx="23" cy="176" r="3.6" fill="#EF4444">
+    <animate attributeName="opacity" values="1;0.4;1" dur="2.2s" begin="0.55s" repeatCount="indefinite"/>
+  </circle>
+  <text x="34" y="180" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#F6ECEE">JavaScript</text>
+  <text x="198" y="180" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#87676F">&#9733; 0</text>
+</svg>

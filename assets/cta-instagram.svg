@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="274" height="44" viewBox="0 0 274 44" role="img" aria-label="INSTAGRAM @bahrein_lm">
+  <defs>
+    <linearGradient id="cta-ig-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#110508"/>
+      <stop offset="100%" stop-color="#280910"/>
+    </linearGradient>
+    <linearGradient id="cta-ig-glint" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF2A4B" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FF2A4B" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#FF2A4B" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="cta-ig-clip"><rect x="1" y="1" width="272" height="42" rx="10"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="272" height="42" rx="10" fill="url(#cta-ig-bg)" stroke="#991B1B" stroke-width="1.3"/>
+  <g clip-path="url(#cta-ig-clip)">
+    <rect x="-80" y="1" width="80" height="2" fill="url(#cta-ig-glint)">
+      <animate attributeName="x" from="-80" to="354" dur="3.6s" begin="1.8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <!-- Icon -->
+  <g transform="translate(16, 13) scale(0.75)">
+    <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="#FF4D6A" stroke-width="2.1"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="#FF4D6A" stroke-width="2.1"/><circle cx="17.5" cy="6.5" r="1.2" fill="#FF4D6A"/>
+  </g>
+  <!-- Coding Text -->
+  <text x="44" y="26" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8" fill="#F8E9EC">
+    INSTAGRAM <tspan fill="#EF4444">//</tspan> <tspan fill="#E5C5CC" font-weight="500">@bahrein_lm</tspan>
+  </text>
+  <!-- Live LED -->
+  <circle cx="258" cy="22" r="2.8" fill="#FF2A4B">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" begin="1.8s" repeatCount="indefinite"/>
+  </circle>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="36" viewBox="0 0 900 36" role="img" aria-label="WOW PROFILE BAHREIN-LM LIVE">
+  <defs>
+    <linearGradient id="tb-bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#090608"/>
+      <stop offset="50%" stop-color="#17070C"/>
+      <stop offset="100%" stop-color="#090608"/>
+    </linearGradient>
+    <linearGradient id="tb-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7F1D1D" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#EF4444" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#7F1D1D" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="275" y="4" width="350" height="28" rx="14" fill="url(#tb-bg)" stroke="#4C121D" stroke-width="1"/>
+  <rect x="310" y="4" width="100" height="1.5" fill="url(#tb-line)">
+    <animate attributeName="x" values="285;515;285" dur="4.2s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="305" cy="18" r="3.5" fill="#EF4444">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="305" cy="18" r="3.5" fill="none" stroke="#EF4444" stroke-width="1">
+    <animate attributeName="r" values="3.5;10;3.5" dur="1.6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.8;0;0.8" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="458" y="22" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" letter-spacing="2.4" fill="#E8D7DA">
+    WOW PROFILE <tspan fill="#DC2626">·</tspan> BAHREIN-LM <tspan fill="#DC2626">·</tspan> <tspan fill="#FF4D6A">LIVE</tspan>
+  </text>
+</svg>

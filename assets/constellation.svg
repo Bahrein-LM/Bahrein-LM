@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="442" viewBox="0 0 900 442" role="img" aria-label="Project Constellation - A universe of work">
+
+  <defs>
+    <linearGradient id="const-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070507"/>
+      <stop offset="52%" stop-color="#0C0609"/>
+      <stop offset="100%" stop-color="#14070B"/>
+    </linearGradient>
+    <radialGradient id="const-glow-tr" cx="85%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#991B1B" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#7F1D1D" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#050507" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="const-glow-bl" cx="15%" cy="90%" r="50%">
+      <stop offset="0%" stop-color="#7F1D1D" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#050507" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="const-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#521521"/>
+      <stop offset="50%" stop-color="#290D14"/>
+      <stop offset="100%" stop-color="#7F1D1D"/>
+    </linearGradient>
+    <linearGradient id="const-scan" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#EF4444" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#EF4444" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#EF4444" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="const-beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#DC2626" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FF2A4B" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#DC2626" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="const-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1E0A0F" stroke-width="0.8"/>
+    </pattern>
+    <clipPath id="const-clip">
+      <rect x="1" y="1" width="898" height="440" rx="18"/>
+    </clipPath>
+    <filter id="const-softglow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="const-strongglow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <defs>
+    <radialGradient id="hub-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#DC2626" stop-opacity="0.62"/>
+      <stop offset="65%" stop-color="#7F1D1D" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#0A0507" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sat-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#991B1B" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#0A0507" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <g clip-path="url(#const-clip)">
+    <rect x="0" y="0" width="900" height="442" fill="url(#const-bg)"/>
+    <rect x="0" y="0" width="900" height="442" fill="url(#const-grid)" opacity="0.72"/>
+    <rect x="0" y="0" width="900" height="442" fill="url(#const-glow-tr)"/>
+    <rect x="0" y="0" width="900" height="442" fill="url(#const-glow-bl)"/>
+    <rect x="0" y="-70" width="900" height="70" fill="url(#const-scan)">
+      <animate attributeName="y" from="-70" to="472" dur="7.5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="-180" y="1" width="180" height="2" fill="url(#const-beam)" opacity="0.85">
+      <animate attributeName="x" from="-180" to="1080" dur="5.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="1" y="1" width="898" height="440" rx="18" fill="none" stroke="url(#const-border)" stroke-width="1.4"/>
+  <g stroke="#7F1D1D" stroke-width="1.3" fill="none" opacity="0.7">
+    <path d="M 10 24 L 10 10 L 24 10"/>
+    <path d="M 876 10 L 890 10 L 890 24"/>
+    <path d="M 10 418 L 10 432 L 24 432"/>
+    <path d="M 876 432 L 890 432 L 890 418"/>
+  </g>
+
+  <text x="48" y="46" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" letter-spacing="2.4" fill="#EF4444">PROJECT CONSTELLATION</text>
+  <text x="48" y="80" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="22" font-weight="700" fill="#F6ECEE">A universe of work</text>
+
+  <line x1="48" y1="104" x2="852" y2="104" stroke="#5E1522" stroke-width="1.2" stroke-dasharray="6 14">
+    <animate attributeName="stroke-dashoffset" from="0" to="-40" dur="2.6s" repeatCount="indefinite"/>
+  </line>
+
+  <!-- Deep space crimson star dust -->
+  <circle cx="96" cy="146" r="1.1" fill="#EF4444" opacity="0.4"><animate attributeName="opacity" values="0.12;0.7;0.12" dur="2.9s" repeatCount="indefinite"/></circle>
+  <circle cx="268" cy="134" r="1.3" fill="#EF4444" opacity="0.4"><animate attributeName="opacity" values="0.12;0.7;0.12" dur="3.6s" repeatCount="indefinite"/></circle>
+  <circle cx="344" cy="342" r="1.0" fill="#EF4444" opacity="0.4"><animate attributeName="opacity" values="0.12;0.7;0.12" dur="2.5s" repeatCount="indefinite"/></circle>
+  <circle cx="560" cy="142" r="1.2" fill="#EF4444" opacity="0.4"><animate attributeName="opacity" values="0.12;0.7;0.12" dur="4.1s" repeatCount="indefinite"/></circle>
+  <circle cx="824" cy="240" r="1.4" fill="#EF4444" opacity="0.4"><animate attributeName="opacity" values="0.12;0.7;0.12" dur="3.3s" repeatCount="indefinite"/></circle>
+  <circle cx="120" cy="326" r="1.1" fill="#EF4444" opacity="0.4"><animate attributeName="opacity" values="0.12;0.7;0.12" dur="3.8s" repeatCount="indefinite"/></circle>
+  <circle cx="522" cy="358" r="1.2" fill="#EF4444" opacity="0.4"><animate attributeName="opacity" values="0.12;0.7;0.12" dur="2.8s" repeatCount="indefinite"/></circle>
+  <circle cx="790" cy="126" r="1.0" fill="#EF4444" opacity="0.4"><animate attributeName="opacity" values="0.12;0.7;0.12" dur="3.5s" repeatCount="indefinite"/></circle>
+  <circle cx="390" cy="138" r="1.1" fill="#EF4444" opacity="0.4"><animate attributeName="opacity" values="0.12;0.7;0.12" dur="4.0s" repeatCount="indefinite"/></circle>
+
+  <!-- Constellation curved links -->
+  <g fill="none" stroke="#6E1726" stroke-width="1.3" stroke-dasharray="4 7">
+    <path id="orbit-left" d="M 450 232 Q 315 224 182 210"/>
+    <path id="orbit-tr" d="M 450 232 Q 600 220 722 162"/>
+    <path id="orbit-br" d="M 450 232 Q 612 228 682 314"/>
+  </g>
+
+  <!-- Live flowing crimson data packets along orbits -->
+  <circle r="3.4" fill="#FF2A4B" filter="url(#const-softglow)">
+    <animateMotion dur="3.4s" repeatCount="indefinite" path="M 450 232 Q 315 224 182 210"/>
+  </circle>
+  <circle r="3.4" fill="#FF2A4B" filter="url(#const-softglow)">
+    <animateMotion dur="3.0s" begin="0.8s" repeatCount="indefinite" path="M 450 232 Q 600 220 722 162"/>
+  </circle>
+  <circle r="3.4" fill="#FF2A4B" filter="url(#const-softglow)">
+    <animateMotion dur="3.8s" begin="1.4s" repeatCount="indefinite" path="M 450 232 Q 612 228 682 314"/>
+  </circle>
+
+  <!-- NODE 1: Left (blogger-ai-app) -->
+  <g>
+    <circle cx="182" cy="210" r="36" fill="url(#sat-glow)"/>
+    <circle cx="182" cy="210" r="34" fill="none" stroke="#7F1D1D" stroke-width="1.2" stroke-dasharray="7 7">
+      <animateTransform attributeName="transform" type="rotate" from="0 182 210" to="360 182 210" dur="20s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="182" cy="210" r="24" fill="#17070B" stroke="#B91C1C" stroke-width="1.5"/>
+    <rect x="170" y="198" width="24" height="24" rx="5" fill="#2A0B11" stroke="#EF4444" stroke-width="1"/>
+    <text x="182" y="214" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#FF6B81">JS</text>
+    <text x="182" y="266" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5" font-weight="700" fill="#F6ECEE">blogger-ai-app</text>
+    <text x="182" y="285" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#87676F">JavaScript · 0 stars</text>
+  </g>
+
+  <!-- NODE 2: Center Hero Supernova (my-porto-app) -->
+  <g>
+    <circle cx="450" cy="232" r="74" fill="url(#hub-glow)">
+      <animate attributeName="r" values="68;78;68" dur="3.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="450" cy="232" r="60" fill="none" stroke="#DC2626" stroke-width="1.4" stroke-dasharray="10 8" opacity="0.85">
+      <animateTransform attributeName="transform" type="rotate" from="0 450 232" to="360 450 232" dur="22s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="450" cy="232" r="49" fill="#24080E" stroke="#EF4444" stroke-width="1.8"/>
+    <circle cx="450" cy="232" r="39" fill="none" stroke="#7F1D1D" stroke-width="1" stroke-dasharray="4 6">
+      <animateTransform attributeName="transform" type="rotate" from="360 450 232" to="0 450 232" dur="15s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="435" y="217" width="30" height="30" rx="6" fill="#3B0B14" stroke="#FF2A4B" stroke-width="1.3"/>
+    <text x="450" y="237" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="700" fill="#FFE4E8">SV</text>
+    <text x="450" y="314" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14.5" font-weight="700" fill="#F6ECEE">my-porto-app</text>
+    <text x="450" y="333" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#EF4444">Svelte · 0 stars</text>
+  </g>
+
+  <!-- NODE 3: Top-Right (google-docs-cln) -->
+  <g>
+    <circle cx="722" cy="162" r="34" fill="url(#sat-glow)"/>
+    <circle cx="722" cy="162" r="32" fill="none" stroke="#7F1D1D" stroke-width="1.2" stroke-dasharray="8 6">
+      <animateTransform attributeName="transform" type="rotate" from="360 722 162" to="0 722 162" dur="19s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="722" cy="162" r="23" fill="#17070B" stroke="#B91C1C" stroke-width="1.5"/>
+    <rect x="710" y="150" width="24" height="24" rx="5" fill="#2A0B11" stroke="#EF4444" stroke-width="1"/>
+    <text x="722" y="166" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#FF6B81">TS</text>
+    <text x="722" y="214" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5" font-weight="700" fill="#F6ECEE">google-docs-cln</text>
+    <text x="722" y="232" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#87676F">TypeScript · 0 stars</text>
+  </g>
+
+  <!-- NODE 4: Bottom-Right (interview-ai-app) -->
+  <g>
+    <circle cx="682" cy="314" r="34" fill="url(#sat-glow)"/>
+    <circle cx="682" cy="314" r="32" fill="none" stroke="#7F1D1D" stroke-width="1.2" stroke-dasharray="8 6">
+      <animateTransform attributeName="transform" type="rotate" from="0 682 314" to="360 682 314" dur="21s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="682" cy="314" r="23" fill="#17070B" stroke="#B91C1C" stroke-width="1.5"/>
+    <rect x="670" y="302" width="24" height="24" rx="5" fill="#2A0B11" stroke="#EF4444" stroke-width="1"/>
+    <text x="682" y="318" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#FF6B81">TS</text>
+    <text x="682" y="366" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5" font-weight="700" fill="#F6ECEE">interview-ai-app</text>
+    <text x="682" y="384" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#87676F">TypeScript · 0 stars</text>
+  </g>
+
+  <text x="852" y="424" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#5E434A">crimson.os // project.constellation</text>
+</svg>

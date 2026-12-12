@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="274" height="44" viewBox="0 0 274 44" role="img" aria-label="GITHUB @bahrein-lm">
+  <defs>
+    <linearGradient id="cta-gh-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#110508"/>
+      <stop offset="100%" stop-color="#280910"/>
+    </linearGradient>
+    <linearGradient id="cta-gh-glint" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF2A4B" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FF2A4B" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#FF2A4B" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="cta-gh-clip"><rect x="1" y="1" width="272" height="42" rx="10"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="272" height="42" rx="10" fill="url(#cta-gh-bg)" stroke="#991B1B" stroke-width="1.3"/>
+  <g clip-path="url(#cta-gh-clip)">
+    <rect x="-80" y="1" width="80" height="2" fill="url(#cta-gh-glint)">
+      <animate attributeName="x" from="-80" to="354" dur="3.6s" begin="0.0s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <!-- Icon -->
+  <g transform="translate(16, 13) scale(0.75)">
+    <path d="M12 1.27a11 11 0 00-3.48 21.46c.55.09.73-.28.73-.55v-1.84c-3.03.64-3.67-1.46-3.67-1.46-.55-1.29-1.28-1.65-1.28-1.65-.92-.65.1-.65.1-.65 1.1 0 1.73 1.1 1.73 1.1.92 1.65 2.57 1.2 3.21.92a2.16 2.16 0 01.64-1.47c-2.47-.27-5.04-1.19-5.04-5.5 0-1.1.46-2.1 1.2-2.84a3.76 3.76 0 010-2.93s.91-.28 3.11 1.1c1.8-.49 3.7-.49 5.5 0 2.1-1.38 3.02-1.1 3.02-1.1a3.76 3.76 0 010 2.93c.83.74 1.2 1.74 1.2 2.94 0 4.21-2.57 5.13-5.04 5.4.45.37.82.92.82 2.02v3.03c0 .27.1.64.73.55A11 11 0 0012 1.27" fill="#FF4D6A"/>
+  </g>
+  <!-- Coding Text -->
+  <text x="44" y="26" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8" fill="#F8E9EC">
+    GITHUB <tspan fill="#EF4444">//</tspan> <tspan fill="#E5C5CC" font-weight="500">@bahrein-lm</tspan>
+  </text>
+  <!-- Live LED -->
+  <circle cx="258" cy="22" r="2.8" fill="#FF2A4B">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" begin="0.0s" repeatCount="indefinite"/>
+  </circle>
+</svg>
